@@ -1,0 +1,1 @@
+{"name":"urji-scholarships-platform","version":"1.0.0","private":true,"scripts":{"dev":"next dev -H 0.0.0.0","build":"next build","start":"next start -H 0.0.0.0"},"dependencies":{"lucide-react":"^0.468.0","next":"^16.5.3","react":"19.2.0","react-dom":"19.2.0"},"devDependencies":{"@types/node":"^22","@types/react":"^19","typescript":"^5"}}

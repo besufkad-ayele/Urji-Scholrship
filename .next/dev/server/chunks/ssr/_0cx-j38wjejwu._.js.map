@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///Users/bisrat/Documents/Github/Urji-Scholrship/app/layout.tsx"],"sourcesContent":["import './globals.css';\nimport type { Metadata } from 'next';\nexport const metadata: Metadata = { title: 'Urji Scholarships — Your China journey, made clear', description: 'Scholarship guidance for Ethiopian students applying to study in China.' };\nexport default function RootLayout({children}:{children:React.ReactNode}) { return <html lang=\"en\"><body>{children}</body></html>; }\n"],"names":["metadata","title","description","RootLayout","children","lang"],"mappings":";;;;;;;;;AAEO,MAAMA,WAAqB;IAAEC,OAAO;IAAsDC,aAAa;AAA0E;AACzK,SAASC,WAAW,EAACC,QAAQ,EAA4B;IAAI,qBAAO,gZAAC;QAAKC,MAAK;kBAAK,cAAA,gZAAC;sBAAMD;;;;;;;;;;;AAAyB"}},
+    {"offset": {"line": 35, "column": 0}, "map": {"version":3,"sources":["file:///Users/bisrat/Documents/Github/Urji-Scholrship/node_modules/.pnpm/next@16.5.3_@types+node@22.20.8_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/next/src/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-rsc']!.ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":"AAAAA,OAAOC,OAAO,GACZC,QAAQ,2NACRC,QAAQ,CAAC,YAAY,CAAEC,kBAAkB","ignoreList":[0]}}]
+}
